@@ -1,0 +1,39 @@
+/* ── Section shell ── */
+.why-advertising {
+  background: var(--ink);
+  padding: 100px 48px;
+  text-align: center;
+}
+
+.why-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.why-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 48px;
+  color: var(--white);
+  line-height: 1.25;
+  margin: 0 0 32px;
+}
+
+.why-attribution {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .why-advertising {
+    padding: 60px 24px;
+  }
+
+  .why-quote {
+    font-size: 28px;
+  }
+}

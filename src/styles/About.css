@@ -1,0 +1,133 @@
+/* ── Section shell ── */
+.about {
+  background: var(--bg-alt);
+  padding: 100px 48px;
+}
+
+.about-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── Left: text column ── */
+.about-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  margin: 0 0 28px;
+}
+
+.about-pullquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 42px;
+  color: var(--ink);
+  line-height: 1.35;
+  margin: 0 0 40px;
+  padding: 0;
+  border: none;
+}
+
+.about-body {
+  font-family: var(--font-body);
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink-2);
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+.about-body:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Right: visual column ── */
+.about-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ── Timeline ── */
+.timeline-wrapper {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.timeline-svg {
+  flex-shrink: 0;
+}
+
+.timeline-labels {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-stop {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.stop-place {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 5px;
+  line-height: 1;
+}
+
+.stop-desc {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--ink-2);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ── Stat pills ── */
+.about-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--green);
+  border: 1.5px solid var(--green);
+  border-radius: 100px;
+  padding: 8px 18px;
+  white-space: nowrap;
+}
+
+/* ── Mobile ── */
+@media (max-width: 900px) {
+  .about {
+    padding: 60px 24px;
+  }
+
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+
+  .about-pullquote {
+    font-size: 24px;
+  }
+}

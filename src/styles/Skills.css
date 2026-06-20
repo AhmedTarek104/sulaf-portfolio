@@ -1,0 +1,106 @@
+/* ── Section shell ── */
+.skills {
+  background: var(--bg);
+  padding: 100px 48px;
+}
+
+.skills-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills-header {
+  margin-bottom: 48px;
+}
+
+.skills-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  border-left: 2px solid var(--gold);
+  padding-left: 12px;
+  margin: 0 0 12px;
+}
+
+.skills-heading {
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.1;
+}
+
+/* ── Three-column grid ── */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.skills-col-title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ── Individual tag ── */
+@keyframes tagFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.skill-tag {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 100px;
+  padding: 6px 16px;
+  cursor: default;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-tag.visible {
+  animation: tagFadeUp 0.35s ease forwards;
+}
+
+.skill-tag:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+/* ── Mobile ── */
+@media (max-width: 900px) {
+  .skills {
+    padding: 60px 24px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .skills-heading {
+    font-size: 36px;
+  }
+}

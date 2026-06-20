@@ -1,0 +1,145 @@
+/* ── Section shell ── */
+.contact {
+  background: var(--bg);
+  padding: 100px 48px;
+}
+
+.contact-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.contact-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.contact-heading {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 16px;
+  line-height: 1.05;
+}
+
+.contact-sub {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--ink-2);
+  line-height: 1.7;
+  margin: 0 0 56px;
+}
+
+/* ── Contact rows ── */
+.contact-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  text-decoration: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* Dim baseline line always visible */
+.contact-row::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.25;
+}
+
+/* Animated overlay line expands on hover */
+.contact-row::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.45s ease;
+}
+
+.contact-row:hover::after {
+  width: 100%;
+}
+
+.contact-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  flex-shrink: 0;
+}
+
+.contact-icon {
+  font-size: 16px;
+  line-height: 1;
+  opacity: 0.7;
+}
+
+.contact-value {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.contact-row:hover .contact-value {
+  color: var(--gold);
+}
+
+.contact-arrow {
+  font-size: 18px;
+  opacity: 0.4;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  margin-left: 6px;
+}
+
+.contact-row:hover .contact-arrow {
+  opacity: 1;
+  transform: translate(3px, -3px);
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .contact {
+    padding: 60px 24px;
+  }
+
+  .contact-heading {
+    font-size: 36px;
+  }
+
+  .contact-value {
+    font-size: 16px;
+  }
+
+  .contact-label {
+    font-size: 11px;
+  }
+}

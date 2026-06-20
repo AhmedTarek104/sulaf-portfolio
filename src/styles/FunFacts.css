@@ -1,0 +1,85 @@
+/* ── Section shell ── */
+.funfacts {
+  background: var(--bg-alt);
+  padding: 100px 48px;
+}
+
+.funfacts-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.funfacts-header {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.funfacts-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin: 0 0 12px;
+}
+
+.funfacts-heading {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.1;
+}
+
+/* ── 3 × 2 card grid ── */
+.funfacts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.fact-card {
+  background: var(--white);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fact-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.fact-emoji {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.fact-text {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── Mobile: 2 × 3 ── */
+@media (max-width: 768px) {
+  .funfacts {
+    padding: 60px 24px;
+  }
+
+  .funfacts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .funfacts-heading {
+    font-size: 30px;
+  }
+}

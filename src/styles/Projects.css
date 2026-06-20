@@ -1,0 +1,268 @@
+/* ── Section ── */
+.projects {
+  background: var(--vanilla);
+  padding: 100px 48px;
+}
+
+.projects-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.projects-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.projects-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.projects-heading {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1;
+}
+
+/* ── Grid ── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ── Base card ── */
+.project-card {
+  border-radius: 16px;
+  padding: 48px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Card 1: Studio Yafa (featured, full-width) ── */
+.card-featured {
+  grid-column: 1 / -1;
+  background: #195c2f;
+  min-height: 400px;
+  gap: 0;
+}
+
+.card-featured:hover {
+  transform: scale(1.01);
+}
+
+.card-featured-inner {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 64px;
+  align-items: center;
+  height: 100%;
+}
+
+.card-featured-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Color swatches (card 1 right column) ── */
+.card-swatches {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.swatch-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.swatch-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.swatch-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: white;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ── Card tags ── */
+.card-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.card-tag--orange { color: #e99927; }
+.card-tag--gold   { color: #C8A97E; }
+.card-tag--dark   { color: #1A1A1A; opacity: 0.7; }
+.card-tag--warm   { color: #6B5B4E; }
+
+/* ── Card titles ── */
+.card-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.card-title--lg {
+  font-size: 52px;
+}
+
+.card-chanel .card-title,
+.card-tyler .card-title,
+.card-collage .card-title {
+  font-size: 38px;
+}
+
+.card-title--dark { color: #1A1A1A; }
+.card-title--ink  { color: #1A1A1A; }
+
+/* ── Card descriptions ── */
+.card-desc {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.65;
+  margin: 0;
+  flex: 1;
+}
+
+.card-desc--lg   { font-size: 18px; }
+
+.card-chanel .card-desc {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.card-tyler .card-desc {
+  font-size: 15px;
+  color: rgba(26, 26, 26, 0.8);
+}
+
+.card-collage .card-desc {
+  font-size: 15px;
+  color: #4A4540;
+}
+
+/* ── Tagline (card 1 only) ── */
+.card-tagline {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 300;
+  font-style: italic;
+  color: #e99927;
+  margin: 0;
+}
+
+/* ── Bottom detail line ── */
+.card-detail {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  margin-top: auto;
+}
+
+.card-detail--gold { color: #C8A97E; }
+.card-detail--dark { color: rgba(26, 26, 26, 0.6); }
+.card-detail--warm { color: #6B5B4E; }
+
+/* ── Card 2: Chanel ── */
+.card-chanel {
+  background: #1A1A1A;
+  min-height: 320px;
+}
+
+.card-chanel:hover {
+  background: #2a2a2a;
+  transform: scale(1.02);
+}
+
+/* ── Card 3: Tyler ── */
+.card-tyler {
+  background: linear-gradient(135deg, #87CEEB 0%, #98D4A3 40%, #FFD700 100%);
+  min-height: 320px;
+}
+
+.card-tyler .card-tag,
+.card-tyler .card-title,
+.card-tyler .card-desc,
+.card-tyler .card-detail {
+  text-shadow: 0 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+.card-tyler:hover {
+  transform: scale(1.02);
+  filter: brightness(1.05);
+}
+
+/* ── Card 4: Personal Collage ── */
+.card-collage {
+  background: #F4F0E8;
+  min-height: 320px;
+}
+
+.card-collage:hover {
+  background: #EDE8DC;
+  transform: scale(1.02);
+}
+
+/* ── Mobile ── */
+@media (max-width: 900px) {
+  .projects {
+    padding: 60px 24px;
+  }
+
+  .projects-heading {
+    font-size: 40px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-featured {
+    grid-column: auto;
+    min-height: auto;
+  }
+
+  .card-featured-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .card-swatches {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .card-title--lg {
+    font-size: 36px;
+  }
+}
